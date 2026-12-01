@@ -1,4 +1,4 @@
-FROM ghcr.io/dockhippie/alpine:latest-amd64@sha256:3bc741aa7a7d205d2072f9a9e27fc5013dfe4638aca7fbebd562eaad2474847f
+FROM ghcr.io/dockhippie/alpine:latest-amd64@sha256:b725eade9a71b1c726956a251923ec67aa75ad502cb626d9860fa4a8a50a5422
 
 VOLUME ["/var/lib/mysql", "/var/lib/backup", "/etc/mysql/conf.d", "/etc/mysql/init.d"]
 EXPOSE 3306
